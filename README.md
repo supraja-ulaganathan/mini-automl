@@ -2,10 +2,8 @@
 
 Upload a CSV, pick a target column, and get a cleaned dataset, a cross-validated comparison of several models against a baseline, SHAP explanations, and a downloadable report and trained model.
 
-**Live demo:** coming soon 
+**Live demo:** https://mini-automl3.streamlit.app/
 *(Free hosting, so the first load may take a minute if the app has been asleep.)*
-
-![App screenshot]soon..
 
 ## Problem statement
 
